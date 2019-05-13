@@ -33,7 +33,9 @@ PS C:\Users\Leo\Code\hello_node> mocha
 
 ![Img2](https://www.evernote.com/shard/s241/sh/14e0c04d-be46-44f3-9536-6ef42ff93614/2dca755931061efd/res/32673e2c-30df-4a2b-9184-020a294c8e80/Image201905121610-3.png)
 
+* 在 phpstorm 測試效果會長這樣
 
+![Img3](https://www.evernote.com/shard/s241/sh/14e0c04d-be46-44f3-9536-6ef42ff93614/2dca755931061efd/res/c181c9be-0c4b-4cae-ba54-5eb65d0189cb/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7%202019-05-13%20%E4%B8%8A%E5%8D%8810.07.08.png)
 
 
 
