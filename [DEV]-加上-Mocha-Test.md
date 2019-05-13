@@ -23,6 +23,7 @@ PS C:\Users\Leo\Code\hello_node> mocha
 
 * 加上語法提示
     - setting -> languages and frameworks -> javascript -> libraries
+    - 選 `Add` , 增加一個 `Node` 
 * 按下 download and install 按鈕
 
 ![Img1](https://www.evernote.com/shard/s241/sh/14e0c04d-be46-44f3-9536-6ef42ff93614/2dca755931061efd/res/a798b08d-c0b8-4b6d-a74a-517e86755b88/Image201905121600-2.png)
